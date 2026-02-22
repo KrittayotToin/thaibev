@@ -1,0 +1,33 @@
+<div class="container">
+  <div class="header">IT 08-1</div>
+
+  <div class="content-box">
+    <div class="post-header">
+      <div class="avatar">C</div>
+      <div class="post-meta">
+        <strong>Change can</strong>
+        <p>16 October 2021 16:00</p>
+      </div>
+    </div>
+    <img src="https://www.perfectpedigreethailand.com/uploads/5/2/5/4/52548193/two-golden-puppy_orig.jpg" class="main-image" alt="Main post image" />
+
+    <div class="input-area">
+      <div class="avatar">B</div>
+      <input
+        [(ngModel)]="newCommentText"
+        (keyup.enter)="onEnter()"
+        placeholder="Comment"
+      />
+    </div>
+
+    <div class="comment-list">
+      <div *ngFor="let c of comments" class="comment-item">
+        <div class="avatar">{{ c.author[0] }}</div>
+        <div class="text-group">
+          <strong>{{ c.author }}</strong>
+          <p>{{ c.message }}</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
